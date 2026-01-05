@@ -1,0 +1,36 @@
+### Регистрация пользователя
+POST http://localhost:3000/api/auth/register
+Content-Type: application/json
+
+{
+  "fullName": "Петр Петров",
+  "birthDate": "1990-01-01",
+  "email": "petr@example.com",
+  "password": "password123"
+}
+
+### Авторизация
+POST http://localhost:3000/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "petr@example.com",
+  "password": "password123"
+}
+
+### Получение своего профиля
+GET http://localhost:3000/api/users/1
+Authorization: Bearer {{token}}
+
+### Получение всех пользователей (админ)
+GET http://localhost:3000/api/users
+Authorization: Bearer {{admin_token}}
+
+### Блокировка пользователя
+PATCH http://localhost:3000/api/users/2/status
+Authorization: Bearer {{admin_token}}
+Content-Type: application/json
+
+{
+  "status": "blocked"
+}
