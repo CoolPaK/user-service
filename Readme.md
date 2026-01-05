@@ -209,6 +209,3 @@ npm run build
 
 # Запуск
 NODE_ENV=production npm start
-
-📄 Лицензия
-MIT License - смотрите файл LICENSE для деталей.
